@@ -2,8 +2,6 @@
 
 Dictionary is a simple app that allows you to search for words and their definitions. It uses the [Free Dictionary API](https://dictionaryapi.dev/) to get the data.
 
-[Live site](https://dictionary-facundo.vercel.app/)
-
 ## Screenshots
 
 ![App Screenshot](./public/screenshot.png)
